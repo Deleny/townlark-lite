@@ -41,3 +41,17 @@ export function readable(color: string, background: string, target = 4.5): strin
   }
   return toward;
 }
+
+/** Like `readable`, but on a dark background it turns the color's own light up instead of mixing in white, so it keeps its hue. */
+export function vivid(color: string, background: string, target = 6): string {
+  if (luminance(background) > 0.35) return readable(color, background);
+  const rgb = parse(color);
+  const [top, low] = [Math.max(...rgb), Math.min(...rgb)];
+  if (top - low < 24) return readable(color, background, target);
+  for (let light = 0.4; light < 0.9; light += 0.02) {
+    const spread = (1 - Math.abs(2 * light - 1)) * 0.62 * 255;
+    const candidate = format(rgb.map((c) => light * 255 - spread / 2 + ((c - low) / (top - low)) * spread) as Rgb);
+    if (contrast(candidate, background) >= target) return candidate;
+  }
+  return readable(color, background, target);
+}

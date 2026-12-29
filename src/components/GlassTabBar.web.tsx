@@ -22,7 +22,7 @@ const ZOOM = 1.12;
 const EDGE = 16; // spare room around the lens picture, for when it stretches
 const RIM = 19; // how wide the bent rim is, in pixels
 const BEND = 14; // twice the largest shift at the very edge, in pixels
-const FRINGE = [1, 1.12, 1.24]; // red, green and blue bend a little differently, like in real glass
+const FRINGE = [1, 1.08, 1.16]; // red, green and blue bend a little differently, like in real glass
 const MAX_BAR = 420;
 
 const calm = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -43,6 +43,7 @@ export function GlassTabBar({ state, emitter, navigateToTab, insets }: BottomTab
 
   const dock = useRef<HTMLDivElement>(null);
   const bar = useRef<HTMLDivElement>(null);
+  const edge = useRef<HTMLDivElement>(null);
   const plain = useRef<HTMLDivElement>(null);
   const glass = useRef<HTMLDivElement>(null);
   const rest = useRef<HTMLDivElement>(null);
@@ -88,6 +89,7 @@ export function GlassTabBar({ state, emitter, navigateToTab, insets }: BottomTab
     }
     const clip = `path(evenodd, "${lens.outsideLens(center, lens.BAR_HEIGHT / 2, box, width)}")`;
     plain.current.style.clipPath = clip;
+    if (edge.current) edge.current.style.clipPath = clip;
     tinted.current.style.left = `${picture.width / 2 - center}px`;
     tinted.current.style.top = `${(picture.height - lens.BAR_HEIGHT) / 2}px`;
     bent.current.style.transform = `scale(${1 + (ZOOM - 1) * up})`;
@@ -236,14 +238,15 @@ export function GlassTabBar({ state, emitter, navigateToTab, insets }: BottomTab
         ref={bar} className="tl-bar" style={{ width, visibility: width ? 'visible' : 'hidden' }}
         onPointerDown={press} onPointerMove={slide} onPointerUp={(event) => release(event)} onPointerCancel={(event) => release(event, true)}
         onContextMenu={(event) => event.preventDefault()}>
-        <div className="tl-body tl-glass tl-edge" />
+        <div className="tl-body tl-glass" />
+        <div ref={edge} className="tl-body tl-edge" />
         <div ref={plain} className="tl-items" style={{ width }} aria-hidden>{items(theme.ink)}</div>
         <div ref={glass} className="tl-lens" aria-hidden>
           <div ref={rest} className="tl-rest" />
           <div
             ref={bent} className="tl-bent"
             style={{ width: picture.width, height: picture.height, marginLeft: -picture.width / 2, marginTop: -picture.height / 2 }}>
-            <div ref={tinted} className="tl-items" style={{ width }}>{items(theme.accentText)}</div>
+            <div ref={tinted} className="tl-items" style={{ width }}>{items(theme.glassTint)}</div>
           </div>
         </div>
         <div ref={rim} className="tl-rim" />

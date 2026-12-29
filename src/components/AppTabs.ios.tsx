@@ -9,7 +9,7 @@ export default function AppTabs() {
   const { theme, t, glass } = useApp();
   if (!glass) return <PlainTabs />;
   return (
-    <NativeTabs tintColor={theme.accentText}>
+    <NativeTabs tintColor={theme.glassTint}>
       {TABS.map(({ name, label, symbol }) => (
         <NativeTabs.Trigger key={name} name={name}>
           <NativeTabs.Trigger.Icon sf={symbol} />

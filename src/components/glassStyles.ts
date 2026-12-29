@@ -35,8 +35,8 @@ export const glassColors = (theme: Theme): CSSProperties =>
     '--tl-tint': theme.accentText,
     '--tl-fill': theme.dark ? 'rgba(38,45,43,.56)' : 'rgba(255,255,255,.62)',
     '--tl-rest': theme.dark ? 'rgba(255,255,255,.13)' : 'rgba(27,33,31,.085)',
-    '--tl-line': theme.dark ? 'rgba(255,255,255,.14)' : 'rgba(27,33,31,.09)',
-    '--tl-shine': theme.dark ? 'rgba(255,255,255,.42)' : 'rgba(255,255,255,.95)',
+    '--tl-line': theme.dark ? 'rgba(255,255,255,.11)' : 'rgba(27,33,31,.09)',
+    '--tl-shine': theme.dark ? 'rgba(255,255,255,.34)' : 'rgba(255,255,255,.95)',
     '--tl-inner': theme.dark ? 'rgba(255,255,255,.10)' : 'rgba(27,33,31,.10)',
     '--tl-shade': theme.dark ? 'rgba(0,0,0,.38)' : 'rgba(27,33,31,.14)',
   }) as CSSProperties;

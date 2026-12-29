@@ -1,5 +1,5 @@
 import { queryString } from '@/lib/api';
-import { contrast, inkOn, readable } from '@/lib/color';
+import { contrast, inkOn, readable, vivid } from '@/lib/color';
 import { distanceKm, formatDistance } from '@/lib/geo';
 import { formatRanges, openStatus, townTime } from '@/lib/hours';
 import { languages, translator, type Language } from '@/lib/i18n';
@@ -90,6 +90,10 @@ describe('colors stay readable', () => {
     }
   });
   test('helpers', () => {
+    for (const color of ['#0F6B66', '#B3123C', '#1D4ED8', '#F5C518', '#333333', '#7A3E9D']) {
+      expect(contrast(vivid(color, '#383D3B'), '#383D3B')).toBeGreaterThanOrEqual(4.5);
+      expect(contrast(vivid(color, '#E9E9E9'), '#E9E9E9')).toBeGreaterThanOrEqual(4.5);
+    }
     expect(inkOn('#FFFFFF')).toBe('#000000');
     expect(readable('#000000', '#FFFFFF')).toBe('#000000');
   });
