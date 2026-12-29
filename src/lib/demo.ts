@@ -1,4 +1,4 @@
-/** Demo mode: answers the same questions as the server from places that ship inside the app. */
+/** Finds, sorts and measures the places that ship inside the app. */
 import data from '@/demo/places.json';
 
 import { distanceKm } from './geo';

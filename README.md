@@ -2,6 +2,10 @@
 
 A free, open source local directory app for iPhone, Android and the web, made with Expo and TypeScript. Fill in one JSON file and you have a city guide.
 
+**[Try the live demo](https://townlark-demo.onrender.com)**
+
+![The home screen, a place, and the home screen in dark mode and Turkish](docs/screens.png)
+
 - Browse by category, search without worrying about accents, see what is open now
 - Sort by distance, save places, call, get directions, share
 - Liquid Glass with an on and off switch: Apple's own on iOS 26, a close likeness on the web, and a plain tab bar on Android
@@ -13,6 +17,8 @@ A free, open source local directory app for iPhone, Android and the web, made wi
 You need Node 22.13 or newer.
 
 ```sh
+git clone https://github.com/Deleny/townlark-lite.git
+cd townlark-lite
 npm install
 npx expo start
 ```
@@ -38,7 +44,7 @@ npm test
 
 ## The full version
 
-The paid version of Townlark adds a Flask server with an admin panel, so you can change places, photos and hours without an app update. It also adds a map, visitor reviews and suggestions that wait for your approval, featured spots with an end date, and CSV import.
+[Townlark](https://soyad.gumroad.com/l/townlark), the paid version, adds a Flask server with an admin panel, so you can change places, photos and hours without an app update. It also adds a map, visitor reviews and suggestions that wait for your approval, featured spots with an end date, and CSV import.
 
 ## License
 

@@ -1,6 +1,5 @@
 /**
- * Opening hours. The same rules as server/townlark/hours.py:
- * a missing day is closed, and a range that ends at or before its start runs past midnight.
+ * Opening hours. A missing day is closed, and a range that ends at or before its start runs past midnight.
  */
 import type { Day, Hours } from './types';
 

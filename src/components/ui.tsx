@@ -10,7 +10,7 @@ import { GlassSurface } from './GlassSurface';
 
 export type IconName = ComponentProps<typeof Ionicons>['name'];
 
-/** Category icons come from the server, so an unknown name must not break the screen. */
+/** Category icons are names in places.json, so an unknown one must not break the screen. */
 export const safeIcon = (name: string, fallback: IconName = 'pricetag'): IconName =>
   name in Ionicons.glyphMap ? (name as IconName) : fallback;
 

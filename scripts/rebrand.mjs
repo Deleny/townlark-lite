@@ -60,4 +60,4 @@ if (color) {
 
 writeFileSync(file, `${JSON.stringify(config, null, 2)}\n`);
 console.log(`${expo.name}, ${expo.ios.bundleIdentifier}, link scheme ${expo.scheme}://`);
-if (color) console.log('Next: replace the pictures in assets/ and set the same color in the admin panel, under Settings.');
+if (color) console.log('Next: replace the pictures in assets/ and set the same color in src/demo/places.json.');

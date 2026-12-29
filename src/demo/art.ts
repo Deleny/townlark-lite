@@ -1,4 +1,4 @@
-/** Pictures for demo mode. Delete this folder's images once you use your own server. */
+/** Pictures for the sample places. Swap them for your own. */
 export const art: Record<string, number> = {
   'arts-and-culture': require('./art/arts-and-culture.jpg'),
   cafes: require('./art/cafes.jpg'),

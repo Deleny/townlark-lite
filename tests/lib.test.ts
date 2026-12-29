@@ -12,7 +12,6 @@ import type { Day, Hours } from '@/lib/types';
 const minute = (time: string) => Number(time.slice(0, 2)) * 60 + Number(time.slice(3));
 
 describe('opening hours', () => {
-  // The same week and the same cases as server/tests/test_helpers.py.
   const hours: Hours = {
     mon: [['09:00', '12:00'], ['13:00', '17:00']],
     tue: [['18:00', '02:00']],
@@ -63,7 +62,7 @@ test('distances', () => {
   expect(formatDistance(0.05, 'mi')).toBe('160 ft');
 });
 
-test('search text is folded like on the server', () => {
+test('search text ignores case and accents', () => {
   expect(fold('  Café  ŞİŞLİ Straße ')).toBe('cafe sisli strasse');
   expect(fold('Iğdır ILICA')).toBe('igdir ilica');
 });
