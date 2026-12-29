@@ -215,7 +215,7 @@ export function GlassTabBar({ state, emitter, navigateToTab, insets }: BottomTab
     ));
 
   return (
-    <div ref={dock} className="tl-dock" style={{ ...glassColors(theme), height: lens.BAR_HEIGHT + barGap(insets.bottom) + 18 }}>
+    <div ref={dock} className="tl-dock" style={{ ...glassColors(theme), height: lens.BAR_HEIGHT + barGap(insets.bottom) + 24, paddingBottom: barGap(insets.bottom) }}>
       <style href="townlark-glass" precedence="default">{GLASS_CSS}</style>
       <svg width="0" height="0" aria-hidden style={{ position: 'absolute' }}>
         <filter

@@ -6,7 +6,7 @@ import { useApp } from '@/state/AppState';
 import { BAR_HEIGHT } from './lens';
 
 /** The gap between the floating bar and the edge of the page. */
-export const barGap = (bottom: number): number => Math.max(14, bottom);
+export const barGap = (bottom: number): number => Math.max(20, bottom);
 
 /**
  * Room to leave under a list, so its last row can be scrolled clear of the floating glass bar.
