@@ -20,8 +20,9 @@ import { Icon } from './ui';
 
 const ZOOM = 1.12;
 const EDGE = 16; // spare room around the lens picture, for when it stretches
-const BEND = 26; // how strongly the rim bends, in pixels
-const FRINGE = [1, 1.09, 1.18]; // red, green and blue bend a little differently, like in real glass
+const RIM = 19; // how wide the bent rim is, in pixels
+const BEND = 14; // twice the largest shift at the very edge, in pixels
+const FRINGE = [1, 1.12, 1.24]; // red, green and blue bend a little differently, like in real glass
 const MAX_BAR = 420;
 
 const calm = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -140,7 +141,7 @@ export function GlassTabBar({ state, emitter, navigateToTab, insets }: BottomTab
     const canvas = document.createElement('canvas');
     canvas.width = picture.width;
     canvas.height = picture.height;
-    const map = lens.lensMap(picture, { width: big.width / ZOOM, height: big.height / ZOOM }, 15);
+    const map = lens.lensMap(picture, { width: big.width / ZOOM, height: big.height / ZOOM }, RIM);
     canvas.getContext('2d')?.putImageData(new ImageData(map, picture.width, picture.height), 0, 0);
     filter.current?.querySelector('feImage')?.setAttribute('href', canvas.toDataURL());
     const m = move.current;

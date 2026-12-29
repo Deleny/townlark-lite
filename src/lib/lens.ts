@@ -53,7 +53,8 @@ export function spring(state: Spring, target: number, seconds: number, stiffness
 /**
  * Where each point of the lens takes its picture from, as pixels for an SVG displacement filter.
  * Red moves sideways, green up and down, 128 means "stay". The middle is flat. The rounded rim bends inwards,
- * the way a thick piece of glass does.
+ * the way a thick piece of glass does. It must not bend faster than the picture moves on, or letters fold over
+ * themselves: keep the bend in pixels under half the width of the rim.
  */
 export function lensMap({ width, height }: Size, lens: Size, rim: number): Uint8ClampedArray<ArrayBuffer> {
   const out = new Uint8ClampedArray(width * height * 4);
@@ -71,7 +72,7 @@ export function lensMap({ width, height }: Size, lens: Size, rim: number): Uint8
       const length = Math.hypot(cx, cy);
       const depth = round - (length + Math.min(Math.max(qx, qy), 0));
       const t = Math.min(1, Math.max(0, 1 - depth / rim));
-      const bend = 1 - Math.sqrt(1 - t * t);
+      const bend = t * t;
       const i = (y * width + x) * 4;
       out[i] = 128 - (length ? (Math.sign(px) * cx) / length : 0) * bend * 127;
       out[i + 1] = 128 - (length ? (Math.sign(py) * cy) / length : 0) * bend * 127;

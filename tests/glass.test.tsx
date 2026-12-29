@@ -72,7 +72,7 @@ test('the lens is flat in the middle and bends inwards at the rim', () => {
   const map = lens.lensMap(size, size, 15);
   const at = (x: number, y: number) => [...map.slice((y * 100 + x) * 4, (y * 100 + x) * 4 + 2)];
   expect(at(50, 30)).toEqual([128, 128]);
-  expect(at(99, 30)[0]).toBeLessThan(60);
+  expect(at(99, 30)[0]).toBeLessThan(20);
   expect(at(0, 30)[0]).toBeGreaterThan(196);
   expect(at(50, 0)[1]).toBeGreaterThan(196);
   expect(at(50, 59)[1]).toBeLessThan(60);
