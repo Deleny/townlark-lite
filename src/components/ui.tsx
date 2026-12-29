@@ -56,11 +56,12 @@ export function Button({
 }
 
 export function IconButton({
-  icon, label, onPress, color, selected, filled = false,
-}: { icon: IconName; label: string; onPress: () => void; color?: string; selected?: boolean; filled?: boolean }) {
+  icon, label, onPress, color, selected, filled = false, floating = false,
+}: { icon: IconName; label: string; onPress: () => void; color?: string; selected?: boolean; filled?: boolean; floating?: boolean }) {
   const { theme, glass } = useApp();
   const face = <Icon name={icon} color={color ?? theme.ink} />;
-  const onGlass = filled && glass;
+  // Glass is for controls that float above the page. A button that scrolls with its card stays plain.
+  const onGlass = floating && glass;
   return (
     <Pressable
       role="button"
@@ -71,7 +72,7 @@ export function IconButton({
       style={({ pressed }) => [
         styles.iconButton,
         // Glass turns invisible inside anything see-through, so it grows under the finger instead of fading.
-        onGlass ? { transform: [{ scale: pressed && Platform.OS === 'web' ? 1.1 : 1 }] } : [filled && { backgroundColor: theme.card }, { opacity: pressed ? 0.6 : 1 }],
+        onGlass ? { transform: [{ scale: pressed && Platform.OS === 'web' ? 1.1 : 1 }] } : [(filled || floating) && { backgroundColor: theme.card }, { opacity: pressed ? 0.6 : 1 }],
       ]}>
       {onGlass ? <GlassSurface>{face}</GlassSurface> : face}
     </Pressable>

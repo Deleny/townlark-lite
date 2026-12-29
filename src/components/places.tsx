@@ -44,7 +44,7 @@ export function Rating({ place }: { place: Place }) {
   );
 }
 
-export function SaveButton({ place, filled }: { place: Place; filled?: boolean }) {
+export function SaveButton({ place, filled, floating }: { place: Place; filled?: boolean; floating?: boolean }) {
   const { theme, t, isSaved, toggleSaved } = useApp();
   const saved = isSaved(place.slug);
   return (
@@ -54,6 +54,7 @@ export function SaveButton({ place, filled }: { place: Place; filled?: boolean }
       label={t(saved ? 'place.unsave' : 'place.save')}
       selected={saved}
       filled={filled}
+      floating={floating}
       onPress={() => toggleSaved(place)}
     />
   );

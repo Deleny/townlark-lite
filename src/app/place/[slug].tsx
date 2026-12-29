@@ -32,8 +32,8 @@ export default function PlaceScreen() {
   const page = [styles.page, { backgroundColor: theme.page }];
   const back = (
     <View style={[styles.floating, { top: top + space.s }]}>
-      <IconButton icon="arrow-back" label={t('state.back')} onPress={goBack} filled />
-      {place.data ?? kept ? <SaveButton place={(place.data ?? kept)!} filled /> : null}
+      <IconButton icon="arrow-back" label={t('state.back')} onPress={goBack} floating />
+      {place.data ?? kept ? <SaveButton place={(place.data ?? kept)!} floating /> : null}
     </View>
   );
 

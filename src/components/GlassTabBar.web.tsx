@@ -146,6 +146,8 @@ export function GlassTabBar({ state, emitter, navigateToTab, insets }: BottomTab
     const m = move.current;
     m.to = lens.centerOf(latest.current.active, width, count);
     m.x = { at: m.to, speed: 0 };
+    const hold = /[?&]lens=([\d.]+)/.exec(location.search); // TEMPORARY
+    if (hold) { m.held = true; m.to = lens.centerOf(Number(hold[1]), width, count); start(); } // TEMPORARY
     draw();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [width, count]);
