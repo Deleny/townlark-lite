@@ -6,6 +6,12 @@ export const BAR_PAD = 4;
 const RISE = 7;
 const WIDER = 1.34;
 
+const MAX_BAR = 420;
+const SIDE = 20;
+
+/** How wide the bar is on a page this wide. Null when the page is hidden behind another screen, and so has no width. */
+export const barWidth = (page: number): number | null => (page < 160 ? null : Math.round(Math.min(MAX_BAR, page - SIDE * 2)));
+
 export type Size = { width: number; height: number };
 
 export const itemWidth = (bar: number, count: number): number => (bar - BAR_PAD * 2) / count;

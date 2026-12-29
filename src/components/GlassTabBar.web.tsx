@@ -23,7 +23,6 @@ const EDGE = 16; // spare room around the lens picture, for when it stretches
 const RIM = 18; // how wide the bent rim is, in pixels
 const BEND = 10; // twice the largest shift at the very edge, in pixels
 const FRINGE = [1, 1.08, 1.16]; // red, green and blue bend a little differently, like in real glass
-const MAX_BAR = 420;
 
 const calm = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -63,7 +62,7 @@ export function GlassTabBar({ state, emitter, navigateToTab, insets }: BottomTab
   useLayoutEffect(() => {
     const element = dock.current;
     if (!element) return;
-    const measure = () => setWidth(Math.round(Math.min(MAX_BAR, element.clientWidth - 40)));
+    const measure = () => setWidth((old) => lens.barWidth(element.clientWidth) ?? old);
     measure();
     const watcher = new ResizeObserver(measure);
     watcher.observe(element);
@@ -149,10 +148,8 @@ export function GlassTabBar({ state, emitter, navigateToTab, insets }: BottomTab
     const m = move.current;
     m.to = lens.centerOf(latest.current.active, width, count);
     m.x = { at: m.to, speed: 0 };
-    const hold = /[?&]lens=([\d.]+)/.exec(location.search); // TEMPORARY
-    if (hold) { m.held = true; m.to = lens.centerOf(Number(hold[1]), width, count); start(); } // TEMPORARY
     draw();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+
   }, [width, count]);
 
   // The page changed in some other way, such as a button on the home screen.
@@ -161,7 +158,7 @@ export function GlassTabBar({ state, emitter, navigateToTab, insets }: BottomTab
     if (!width || m.held || m.next >= 0) return;
     m.to = lens.centerOf(active, width, count);
     start();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+
   }, [active]);
 
   useEffect(() => () => {

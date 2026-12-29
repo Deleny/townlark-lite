@@ -44,6 +44,10 @@ test('a device without glass gets the plain bar and no switch', async () => {
   expect(systemBar()).toBe(false);
 });
 
+test('the bar keeps its width while its page is hidden behind another screen', () => {
+  expect([390, 1280, 0].map(lens.barWidth)).toEqual([350, 420, null]);
+});
+
 test('the lens follows the finger and stays on the bar', () => {
   expect(lens.centerOf(0, 348, 4)).toBe(46.5);
   expect([-50, 10, 95, 200, 340, 900].map((x) => lens.indexAt(x, 348, 4))).toEqual([0, 0, 1, 2, 3, 3]);
