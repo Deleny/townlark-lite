@@ -20,8 +20,8 @@ import { Icon } from './ui';
 
 const ZOOM = 1.12;
 const EDGE = 16; // spare room around the lens picture, for when it stretches
-const RIM = 19; // how wide the bent rim is, in pixels
-const BEND = 14; // twice the largest shift at the very edge, in pixels
+const RIM = 18; // how wide the bent rim is, in pixels
+const BEND = 10; // twice the largest shift at the very edge, in pixels
 const FRINGE = [1, 1.08, 1.16]; // red, green and blue bend a little differently, like in real glass
 const MAX_BAR = 420;
 

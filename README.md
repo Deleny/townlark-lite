@@ -4,6 +4,7 @@ A free, open source local directory app for iPhone, Android and the web, made wi
 
 - Browse by category, search without worrying about accents, see what is open now
 - Sort by distance, save places, call, get directions, share
+- Liquid Glass with an on and off switch: Apple's own on iOS 26, a close likeness on the web, and a plain tab bar on Android
 - Light and dark themes, in English, Turkish and Spanish
 - 24 sample places in an invented town, with drawings made for it
 

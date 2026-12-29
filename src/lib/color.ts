@@ -43,7 +43,7 @@ export function readable(color: string, background: string, target = 4.5): strin
 }
 
 /** Like `readable`, but on a dark background it turns the color's own light up instead of mixing in white, so it keeps its hue. */
-export function vivid(color: string, background: string, target = 6): string {
+export function vivid(color: string, background: string, target = 4.8): string {
   if (luminance(background) > 0.35) return readable(color, background);
   const rgb = parse(color);
   const [top, low] = [Math.max(...rgb), Math.min(...rgb)];
