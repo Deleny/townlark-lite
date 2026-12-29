@@ -4,6 +4,7 @@ import { createContext, use, useCallback, useEffect, useMemo, useState, type Rea
 import { useColorScheme } from 'react-native';
 
 import { api } from '@/lib/api';
+import { hasGlass } from '@/lib/glass';
 import { isLanguage, translator, type Language, type Translate } from '@/lib/i18n';
 import { load, save } from '@/lib/storage';
 import { makeTheme, type Theme } from '@/lib/theme';
@@ -11,12 +12,14 @@ import type { Place, TownConfig } from '@/lib/types';
 import { useRemote, type Remote } from '@/lib/useRemote';
 
 export type Appearance = 'auto' | 'light' | 'dark';
-type Preferences = { appearance: Appearance; language: Language | 'auto' };
+type Preferences = { appearance: Appearance; language: Language | 'auto'; glass: boolean };
 
 type AppState = {
   ready: boolean;
   town: Remote<TownConfig>;
   theme: Theme;
+  /** Liquid Glass is wanted, and this device can show it. */
+  glass: boolean;
   t: Translate;
   language: Language;
   preferences: Preferences;
@@ -28,7 +31,7 @@ type AppState = {
 };
 
 const Context = createContext<AppState | null>(null);
-const DEFAULTS: Preferences = { appearance: 'auto', language: 'auto' };
+const DEFAULTS: Preferences = { appearance: 'auto', language: 'auto', glass: true };
 const DEFAULT_ACCENT = '#0F6B66';
 
 export const deviceLanguage = (): Language => {
@@ -57,6 +60,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
         setAll({
           appearance: prefs.appearance === 'light' || prefs.appearance === 'dark' ? prefs.appearance : 'auto',
           language: isLanguage(prefs.language) ? prefs.language : 'auto',
+          glass: prefs.glass !== false,
         });
       }
       if (Array.isArray(places)) setSaved(places);
@@ -94,6 +98,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
 
   const language = preferences.language === 'auto' ? deviceLanguage() : preferences.language;
   const dark = preferences.appearance === 'auto' ? system === 'dark' : preferences.appearance === 'dark';
+  const glass = hasGlass && preferences.glass;
   const accent = town.data?.accent ?? DEFAULT_ACCENT;
   const theme = useMemo(() => makeTheme(accent, dark), [accent, dark]);
   const t = useMemo(() => translator(language), [language]);
@@ -101,10 +106,10 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
 
   const value = useMemo<AppState>(
     () => ({
-      ready: loaded, town, theme, t, language, preferences, setPreferences, saved,
+      ready: loaded, town, theme, glass, t, language, preferences, setPreferences, saved,
       isSaved: (slug) => slugs.has(slug), toggleSaved, refreshSaved,
     }),
-    [loaded, town, theme, t, language, preferences, setPreferences, saved, slugs, toggleSaved, refreshSaved],
+    [loaded, town, theme, glass, t, language, preferences, setPreferences, saved, slugs, toggleSaved, refreshSaved],
   );
   return <Context value={value}>{children}</Context>;
 }

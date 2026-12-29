@@ -5,17 +5,20 @@ import { PlaceRow } from '@/components/places';
 import { Screen } from '@/components/Screen';
 import { Button, Message } from '@/components/ui';
 import { space } from '@/lib/theme';
+import { useBarSpace } from '@/lib/useBarSpace';
 import { useApp } from '@/state/AppState';
 
 export default function Saved() {
   const { t, saved } = useApp();
+  const { list } = useBarSpace();
   return (
     <Screen title={t('saved.title')}>
       <FlatList
         data={saved}
         keyExtractor={(place) => place.slug}
         renderItem={({ item }) => <PlaceRow place={item} />}
-        contentContainerStyle={styles.list}
+        contentInsetAdjustmentBehavior="automatic"
+        contentContainerStyle={[styles.list, { paddingBottom: space.l + list }]}
         ListEmptyComponent={
           <Message
             icon="heart-outline"

@@ -19,7 +19,7 @@ export const en = {
   'status.opensToday': 'Closed, opens {time}', 'status.opensDay': 'Closed, opens {day} {time}',
   'rating.summary.one': '{rating} from {n} review', 'rating.summary.other': '{rating} from {n} reviews', 'rating.stars': '{n} of 5 stars', 'rating.new': 'New',
   'more.title': 'More', 'more.contact': 'Contact us', 'more.appearance': 'Appearance',
-  'more.language': 'Language', 'more.auto': 'Automatic', 'more.light': 'Light', 'more.dark': 'Dark', 'more.version': 'Version {version}',
+  'more.language': 'Language', 'more.auto': 'Automatic', 'more.light': 'Light', 'more.dark': 'Dark', 'more.glassHelp': 'See-through tab bar and buttons that bend what is behind them.', 'more.version': 'Version {version}',
   'state.offline': 'No connection. Showing what was saved last time.', 'state.failed': 'This could not load', 'state.failedHelp': 'Check your connection and try again.',
   'state.retry': 'Try again', 'state.loading': 'Loading', 'state.back': 'Back',
   'day.mon': 'Monday', 'day.tue': 'Tuesday', 'day.wed': 'Wednesday', 'day.thu': 'Thursday', 'day.fri': 'Friday', 'day.sat': 'Saturday', 'day.sun': 'Sunday',

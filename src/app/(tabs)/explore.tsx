@@ -11,6 +11,7 @@ import { radius, space } from '@/lib/theme';
 import type { Coords, Sort } from '@/lib/types';
 import { usePlaces } from '@/lib/usePlaces';
 import { useRemote } from '@/lib/useRemote';
+import { useBarSpace } from '@/lib/useBarSpace';
 import { useApp } from '@/state/AppState';
 
 const SORTS = { rating: 'explore.rated', name: 'explore.az', newest: 'explore.newest' } as const;
@@ -62,6 +63,7 @@ export default function Explore() {
     [q, category, openNow, sort, near],
   );
   const places = usePlaces(query);
+  const { list } = useBarSpace();
 
   const toggleNear = async () => {
     setProblem(null);
@@ -128,7 +130,8 @@ export default function Explore() {
           ListEmptyComponent={
             <Message icon="search" title={t('explore.none')} body={t('explore.noneHelp')} action={<Button quiet label={t('explore.reset')} onPress={reset} />} />
           }
-          contentContainerStyle={styles.list}
+          contentInsetAdjustmentBehavior="automatic"
+          contentContainerStyle={[styles.list, { paddingBottom: space.xxl + list }]}
           onEndReached={() => void places.loadMore()}
           onEndReachedThreshold={0.6}
           onRefresh={places.reload}

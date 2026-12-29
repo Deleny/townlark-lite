@@ -21,7 +21,7 @@ export const es: Strings = {
   'status.opensToday': 'Cerrado, abre a las {time}', 'status.opensDay': 'Cerrado, abre el {day} a las {time}',
   'rating.summary.one': '{rating} de {n} reseña', 'rating.summary.other': '{rating} de {n} reseñas', 'rating.stars': '{n} de 5 estrellas', 'rating.new': 'Nuevo',
   'more.title': 'Más', 'more.contact': 'Contacto', 'more.appearance': 'Apariencia',
-  'more.language': 'Idioma', 'more.auto': 'Automático', 'more.light': 'Claro', 'more.dark': 'Oscuro', 'more.version': 'Versión {version}',
+  'more.language': 'Idioma', 'more.auto': 'Automático', 'more.light': 'Claro', 'more.dark': 'Oscuro', 'more.glassHelp': 'Barra y botones transparentes que curvan lo que hay detrás.', 'more.version': 'Versión {version}',
   'state.offline': 'Sin conexión. Se muestra lo guardado la última vez.', 'state.failed': 'No se pudo cargar', 'state.failedHelp': 'Revisa tu conexión e inténtalo de nuevo.',
   'state.retry': 'Reintentar', 'state.loading': 'Cargando', 'state.back': 'Atrás',
   'day.mon': 'lunes', 'day.tue': 'martes', 'day.wed': 'miércoles', 'day.thu': 'jueves', 'day.fri': 'viernes', 'day.sat': 'sábado', 'day.sun': 'domingo',

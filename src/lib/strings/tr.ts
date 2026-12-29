@@ -21,7 +21,7 @@ export const tr: Strings = {
   'status.opensToday': 'Kapalı, açılış {time}', 'status.opensDay': 'Kapalı, açılış {day} {time}',
   'rating.summary.one': '{n} yorumda {rating}', 'rating.summary.other': '{n} yorumda {rating}', 'rating.stars': '5 üzerinden {n} yıldız', 'rating.new': 'Yeni',
   'more.title': 'Diğer', 'more.contact': 'Bize ulaşın', 'more.appearance': 'Görünüm',
-  'more.language': 'Dil', 'more.auto': 'Otomatik', 'more.light': 'Açık', 'more.dark': 'Koyu', 'more.version': 'Sürüm {version}',
+  'more.language': 'Dil', 'more.auto': 'Otomatik', 'more.light': 'Açık', 'more.dark': 'Koyu', 'more.glassHelp': 'Arkasındakini büken, saydam sekme çubuğu ve düğmeler.', 'more.version': 'Sürüm {version}',
   'state.offline': 'Bağlantı yok. En son kaydedilenler gösteriliyor.', 'state.failed': 'Yüklenemedi', 'state.failedHelp': 'Bağlantınızı kontrol edip tekrar deneyin.',
   'state.retry': 'Tekrar dene', 'state.loading': 'Yükleniyor', 'state.back': 'Geri',
   'day.mon': 'Pazartesi', 'day.tue': 'Salı', 'day.wed': 'Çarşamba', 'day.thu': 'Perşembe', 'day.fri': 'Cuma', 'day.sat': 'Cumartesi', 'day.sun': 'Pazar',

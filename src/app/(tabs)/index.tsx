@@ -9,6 +9,7 @@ import { inkOn } from '@/lib/color';
 import { radius, space } from '@/lib/theme';
 import type { Sort } from '@/lib/types';
 import { useRemote } from '@/lib/useRemote';
+import { useBarSpace } from '@/lib/useBarSpace';
 import { useApp } from '@/state/AppState';
 
 type ExploreParams = { category?: string; sort?: Sort; open?: '1'; focus?: '1' };
@@ -17,6 +18,7 @@ const explore = (params: ExploreParams) =>
 
 export default function Home() {
   const { theme, t, town } = useApp();
+  const { list } = useBarSpace();
   const categories = useRemote('categories', api.categories);
   const featured = useRemote('home:featured', () => api.places({ featured: true, perPage: 10 }));
   const top = useRemote('home:top', () => api.places({ sort: 'rating', perPage: 6 }));
@@ -30,7 +32,8 @@ export default function Home() {
   return (
     <Screen>
       <ScrollView
-        contentContainerStyle={styles.content}
+        contentInsetAdjustmentBehavior="automatic"
+        contentContainerStyle={{ paddingBottom: space.xxl + list }}
         refreshControl={<RefreshControl refreshing={false} onRefresh={reload} tintColor={theme.accentText} />}>
         <View style={styles.block}>
           <Txt kind="title">{town.data.townName}</Txt>
@@ -102,7 +105,6 @@ function Section({ title, action, onAction, children }: { title: string; action?
 }
 
 const styles = StyleSheet.create({
-  content: { paddingBottom: space.xxl },
   block: { padding: space.l, gap: space.s },
   search: { flexDirection: 'row', alignItems: 'center', gap: space.s, minHeight: 50, borderWidth: 1, borderRadius: radius.m, paddingHorizontal: space.l, marginTop: space.s },
   section: { marginTop: space.l, gap: space.m },

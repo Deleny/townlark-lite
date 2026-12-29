@@ -3,10 +3,13 @@ import type { ReactNode } from 'react';
 import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
 import { Screen } from '@/components/Screen';
+import { Toggle } from '@/components/Toggle';
 import { Chip, Icon, Txt, type IconName } from '@/components/ui';
+import { hasGlass } from '@/lib/glass';
 import { languages, type Language } from '@/lib/i18n';
 import { email } from '@/lib/links';
 import { radius, space } from '@/lib/theme';
+import { useBarSpace } from '@/lib/useBarSpace';
 import { useApp, type Appearance } from '@/state/AppState';
 
 const APPEARANCES: { value: Appearance; label: 'more.auto' | 'more.light' | 'more.dark' }[] = [
@@ -17,10 +20,11 @@ const APPEARANCES: { value: Appearance; label: 'more.auto' | 'more.light' | 'mor
 
 export default function More() {
   const { theme, t, town, preferences, setPreferences } = useApp();
+  const { list } = useBarSpace();
   const info = town.data;
   return (
     <Screen title={t('more.title')}>
-      <ScrollView contentContainerStyle={styles.content}>
+      <ScrollView contentInsetAdjustmentBehavior="automatic" contentContainerStyle={[styles.content, { paddingBottom: space.l + list }]}>
         <View style={[styles.links, { backgroundColor: theme.card, borderColor: theme.line }]}>
           {info?.contactEmail ? <Row icon="mail-outline" label={t('more.contact')} onPress={() => void email(info.contactEmail)} /> : null}
         </View>
@@ -29,6 +33,15 @@ export default function More() {
             <Chip key={value} label={t(label)} selected={preferences.appearance === value} onPress={() => setPreferences({ appearance: value })} />
           ))}
         </Choice>
+        {hasGlass ? (
+          <View style={[styles.setting, { backgroundColor: theme.card, borderColor: theme.line }]}>
+            <View style={styles.grow}>
+              <Txt kind="strong">Liquid Glass</Txt>
+              <Txt kind="small">{t('more.glassHelp')}</Txt>
+            </View>
+            <Toggle label="Liquid Glass" on={preferences.glass} onChange={(glass) => setPreferences({ glass })} />
+          </View>
+        ) : null}
         <Choice title={t('more.language')}>
           <Chip label={t('more.auto')} selected={preferences.language === 'auto'} onPress={() => setPreferences({ language: 'auto' })} />
           {(Object.keys(languages) as Language[]).map((code) => (
@@ -60,6 +73,7 @@ const styles = StyleSheet.create({
   content: { padding: space.l, gap: space.xl },
   links: { borderWidth: 1, borderRadius: radius.m, paddingHorizontal: space.l },
   row: { minHeight: 56, flexDirection: 'row', alignItems: 'center', gap: space.m },
+  setting: { minHeight: 72, flexDirection: 'row', alignItems: 'center', gap: space.l, borderWidth: 1, borderRadius: radius.m, paddingHorizontal: space.l, paddingVertical: space.m },
   grow: { flex: 1 },
   choice: { gap: space.m },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.s },

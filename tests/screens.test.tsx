@@ -4,6 +4,7 @@ import { fireEvent, renderRouter, screen, waitFor } from 'expo-router/testing-li
 
 jest.mock('expo-font', () => ({ ...jest.requireActual('expo-font'), useFonts: () => [true, null] }));
 jest.mock('expo-localization', () => ({ getLocales: () => [{ languageCode: 'en' }] }));
+jest.mock('@/lib/glass', () => ({ hasGlass: false }));
 jest.mock('@/lib/location', () => ({ whereAmI: async () => ({ lat: 38.701, lng: -9.4227 }) }));
 
 beforeEach(() => AsyncStorage.clear());

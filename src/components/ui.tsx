@@ -1,10 +1,12 @@
 /** The small building blocks every screen uses. */
 import Ionicons from '@expo/vector-icons/Ionicons';
 import type { ComponentProps, ReactNode } from 'react';
-import { ActivityIndicator, Pressable, StyleSheet, Text, TextInput, View, type TextInputProps, type TextProps, type ViewStyle } from 'react-native';
+import { ActivityIndicator, Platform, Pressable, StyleSheet, Text, TextInput, View, type TextInputProps, type TextProps, type ViewStyle } from 'react-native';
 
 import { HEADING, radius, space } from '@/lib/theme';
 import { useApp } from '@/state/AppState';
+
+import { GlassSurface } from './GlassSurface';
 
 export type IconName = ComponentProps<typeof Ionicons>['name'];
 
@@ -56,7 +58,9 @@ export function Button({
 export function IconButton({
   icon, label, onPress, color, selected, filled = false,
 }: { icon: IconName; label: string; onPress: () => void; color?: string; selected?: boolean; filled?: boolean }) {
-  const { theme } = useApp();
+  const { theme, glass } = useApp();
+  const face = <Icon name={icon} color={color ?? theme.ink} />;
+  const onGlass = filled && glass;
   return (
     <Pressable
       role="button"
@@ -64,8 +68,12 @@ export function IconButton({
       {...(selected === undefined ? {} : { 'aria-pressed': selected, accessibilityState: { selected } })}
       hitSlop={6}
       onPress={onPress}
-      style={({ pressed }) => [styles.iconButton, filled && { backgroundColor: theme.card }, { opacity: pressed ? 0.6 : 1 }]}>
-      <Icon name={icon} color={color ?? theme.ink} />
+      style={({ pressed }) => [
+        styles.iconButton,
+        // Glass turns invisible inside anything see-through, so it grows under the finger instead of fading.
+        onGlass ? { transform: [{ scale: pressed && Platform.OS === 'web' ? 1.1 : 1 }] } : [filled && { backgroundColor: theme.card }, { opacity: pressed ? 0.6 : 1 }],
+      ]}>
+      {onGlass ? <GlassSurface>{face}</GlassSurface> : face}
     </Pressable>
   );
 }
