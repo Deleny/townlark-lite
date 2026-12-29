@@ -1,0 +1,44 @@
+# Townlark Lite
+
+A free, open source local directory app for iPhone, Android and the web, made with Expo and TypeScript. Fill in one JSON file and you have a city guide.
+
+- Browse by category, search without worrying about accents, see what is open now
+- Sort by distance, save places, call, get directions, share
+- Light and dark themes, in English, Turkish and Spanish
+- 24 sample places in an invented town, with drawings made for it
+
+## Run it
+
+You need Node 22.13 or newer.
+
+```sh
+npm install
+npx expo start
+```
+
+Scan the code with Expo Go, or press `w` for the browser.
+
+## Use your own places
+
+Edit `src/demo/places.json`. Hours look like `{"mon": [["09:00", "17:00"]]}`, and a closing time earlier than the opening time runs past midnight. The town's name, color and time zone are at the top of the file. Then change the app's own name and id:
+
+```sh
+npm run rebrand -- --name "Riverton" --id com.yourcompany.riverton --color "#8B2E3F"
+```
+
+A change to a place needs an app update, because the places are inside the app.
+
+## Checks
+
+```sh
+npm run typecheck
+npm test
+```
+
+## The full version
+
+The paid version of Townlark adds a Flask server with an admin panel, so you can change places, photos and hours without an app update. It also adds a map, visitor reviews and suggestions that wait for your approval, featured spots with an end date, and CSV import.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The heading font, Bricolage Grotesque, has the SIL Open Font License. The icons are Ionicons, under MIT.

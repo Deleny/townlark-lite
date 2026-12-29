@@ -1,0 +1,1872 @@
+{
+ "config": {
+  "townName": "Larkhaven",
+  "tagline": "Eat, stay and wander by the harbor",
+  "accent": "#0F6B66",
+  "timezone": "Europe/Lisbon",
+  "distanceUnit": "km",
+  "center": {
+   "lat": 38.6979,
+   "lng": -9.4215
+  },
+  "contactEmail": "hello@example.com"
+ },
+ "categories": [
+  {
+   "slug": "restaurants",
+   "name": "Restaurants",
+   "icon": "restaurant",
+   "color": "#B4452F"
+  },
+  {
+   "slug": "cafes",
+   "name": "Cafes",
+   "icon": "cafe",
+   "color": "#8A5A2B"
+  },
+  {
+   "slug": "places-to-stay",
+   "name": "Places to stay",
+   "icon": "bed",
+   "color": "#3F5AA6"
+  },
+  {
+   "slug": "shops",
+   "name": "Shops",
+   "icon": "bag-handle",
+   "color": "#9A3D73"
+  },
+  {
+   "slug": "outdoors",
+   "name": "Outdoors",
+   "icon": "leaf",
+   "color": "#3C7A3F"
+  },
+  {
+   "slug": "arts-and-culture",
+   "name": "Arts and culture",
+   "icon": "color-palette",
+   "color": "#6A4BA3"
+  },
+  {
+   "slug": "health",
+   "name": "Health",
+   "icon": "medkit",
+   "color": "#1F7A8C"
+  },
+  {
+   "slug": "services",
+   "name": "Services",
+   "icon": "hammer",
+   "color": "#5B6470"
+  }
+ ],
+ "listings": [
+  {
+   "slug": "boatbuilders-museum",
+   "name": "Boatbuilders' Museum",
+   "summary": "Tools, models and a half-built sloop",
+   "category": {
+    "slug": "arts-and-culture",
+    "name": "Arts and culture",
+    "icon": "color-palette",
+    "color": "#6A4BA3"
+   },
+   "address": "2 Slipway",
+   "lat": 38.6975,
+   "lng": -9.4167,
+   "priceLevel": 1,
+   "rating": 0.0,
+   "reviewCount": 0,
+   "featured": false,
+   "hours": {
+    "tue": [
+     [
+      "10:00",
+      "16:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "16:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:00",
+      "16:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:00",
+      "16:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "16:00"
+     ]
+    ],
+    "sun": [
+     [
+      "10:00",
+      "16:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Volunteers work on the boat on Fridays and like questions. Children can try the rope machine.",
+   "phone": "+351 555 0117",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "museum",
+    "history",
+    "kids"
+   ],
+   "shareUrl": "",
+   "art": "arts-and-culture",
+   "reviews": []
+  },
+  {
+   "slug": "bright-side-laundry",
+   "name": "Bright Side Laundry",
+   "summary": "Wash, dry and fold, or do it yourself",
+   "category": {
+    "slug": "services",
+    "name": "Services",
+    "icon": "hammer",
+    "color": "#5B6470"
+   },
+   "address": "58 Station Road",
+   "lat": 38.7028,
+   "lng": -9.4173,
+   "priceLevel": 1,
+   "rating": 0.0,
+   "reviewCount": 0,
+   "featured": false,
+   "hours": {
+    "mon": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "thu": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "fri": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Eight machines, free wifi and a good bench outside. Leave a bag before noon for pickup the next day.",
+   "phone": "+351 555 0122",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "laundry",
+    "wifi"
+   ],
+   "shareUrl": "",
+   "art": "services",
+   "reviews": []
+  },
+  {
+   "slug": "bunk-compass",
+   "name": "Bunk & Compass",
+   "summary": "Hostel beds, a shared kitchen and trail maps",
+   "category": {
+    "slug": "places-to-stay",
+    "name": "Places to stay",
+    "icon": "bed",
+    "color": "#3F5AA6"
+   },
+   "address": "61 Station Road",
+   "lat": 38.7031,
+   "lng": -9.4169,
+   "priceLevel": 1,
+   "rating": 0.0,
+   "reviewCount": 0,
+   "featured": false,
+   "hours": {
+    "mon": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "tue": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "wed": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "thu": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "fri": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Dorms and four private rooms. Someone at the desk always knows which path is muddy.",
+   "phone": "+351 555 0108",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "hostel",
+    "hikers",
+    "kitchen"
+   ],
+   "shareUrl": "",
+   "art": "places-to-stay",
+   "reviews": []
+  },
+  {
+   "slug": "field-thread",
+   "name": "Field & Thread",
+   "summary": "Wool, linen and mending while you wait",
+   "category": {
+    "slug": "shops",
+    "name": "Shops",
+    "icon": "bag-handle",
+    "color": "#9A3D73"
+   },
+   "address": "12 Church Square",
+   "lat": 38.6998,
+   "lng": -9.4204,
+   "priceLevel": 2,
+   "rating": 0.0,
+   "reviewCount": 0,
+   "featured": false,
+   "hours": {
+    "mon": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "sat": [
+     [
+      "09:30",
+      "16:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Clothes that are meant to last, plus a repair table every Saturday morning.",
+   "phone": "+351 555 0109",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "clothes",
+    "repair",
+    "wool"
+   ],
+   "shareUrl": "",
+   "art": "shops",
+   "reviews": []
+  },
+  {
+   "slug": "greenway-pharmacy",
+   "name": "Greenway Pharmacy",
+   "summary": "Prescriptions, advice and flu shots",
+   "category": {
+    "slug": "health",
+    "name": "Health",
+    "icon": "medkit",
+    "color": "#1F7A8C"
+   },
+   "address": "30 Church Square",
+   "lat": 38.7003,
+   "lng": -9.4217,
+   "priceLevel": 0,
+   "rating": 0.0,
+   "reviewCount": 0,
+   "featured": false,
+   "hours": {
+    "mon": [
+     [
+      "08:30",
+      "19:00"
+     ]
+    ],
+    "tue": [
+     [
+      "08:30",
+      "19:00"
+     ]
+    ],
+    "wed": [
+     [
+      "08:30",
+      "19:00"
+     ]
+    ],
+    "thu": [
+     [
+      "08:30",
+      "19:00"
+     ]
+    ],
+    "fri": [
+     [
+      "08:30",
+      "19:00"
+     ]
+    ],
+    "sat": [
+     [
+      "09:00",
+      "13:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Walk in for advice. There is a private room if you would rather not talk at the counter.",
+   "phone": "+351 555 0118",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "pharmacy",
+    "advice"
+   ],
+   "shareUrl": "",
+   "art": "health",
+   "reviews": []
+  },
+  {
+   "slug": "harbor-dental",
+   "name": "Harbor Dental",
+   "summary": "Family dentists with same-day emergency slots",
+   "category": {
+    "slug": "health",
+    "name": "Health",
+    "icon": "medkit",
+    "color": "#1F7A8C"
+   },
+   "address": "44 Station Road",
+   "lat": 38.7023,
+   "lng": -9.4182,
+   "priceLevel": 0,
+   "rating": 0.0,
+   "reviewCount": 0,
+   "featured": false,
+   "hours": {
+    "mon": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "tue": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "wed": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "thu": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "fri": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Call before ten for an emergency appointment. The entrance is step-free.",
+   "phone": "+351 555 0119",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "dentist",
+    "emergency",
+    "family"
+   ],
+   "shareUrl": "",
+   "art": "health",
+   "reviews": []
+  },
+  {
+   "slug": "harbor-light-inn",
+   "name": "Harbor Light Inn",
+   "summary": "Nine rooms above the old boat sheds",
+   "category": {
+    "slug": "places-to-stay",
+    "name": "Places to stay",
+    "icon": "bed",
+    "color": "#3F5AA6"
+   },
+   "address": "1 Quay Street",
+   "lat": 38.6988,
+   "lng": -9.4186,
+   "priceLevel": 3,
+   "rating": 5.0,
+   "reviewCount": 1,
+   "featured": true,
+   "hours": {
+    "mon": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "tue": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "wed": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "thu": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "fri": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Every room looks at the water. Breakfast is included, and bikes are free to borrow.",
+   "phone": "+351 555 0106",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "sea view",
+    "breakfast",
+    "bikes"
+   ],
+   "shareUrl": "",
+   "art": "places-to-stay",
+   "reviews": [
+    {
+     "id": 5,
+     "author": "Priya",
+     "rating": 5,
+     "body": "We woke up to the sound of the boats. Lovely breakfast.",
+     "createdAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "slug": "heron-marsh-trail",
+   "name": "Heron Marsh Trail",
+   "summary": "An easy loop of boardwalk with bird hides",
+   "category": {
+    "slug": "outdoors",
+    "name": "Outdoors",
+    "icon": "leaf",
+    "color": "#3C7A3F"
+   },
+   "address": "Marsh Road car park",
+   "lat": 38.6927,
+   "lng": -9.4289,
+   "priceLevel": 0,
+   "rating": 5.0,
+   "reviewCount": 1,
+   "featured": false,
+   "hours": {
+    "mon": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "tue": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "wed": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "thu": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "fri": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Five kilometers, flat all the way and fine for wheelchairs and strollers. Best at high tide, early in the day.",
+   "phone": "+351 555 0112",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "walk",
+    "birds",
+    "accessible"
+   ],
+   "shareUrl": "",
+   "art": "outdoors",
+   "reviews": [
+    {
+     "id": 7,
+     "author": "Mina",
+     "rating": 5,
+     "body": "Saw three herons before breakfast. The boardwalk is stroller friendly.",
+     "createdAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "slug": "juniper-house",
+   "name": "Juniper House",
+   "summary": "A calm guesthouse with a walled garden",
+   "category": {
+    "slug": "places-to-stay",
+    "name": "Places to stay",
+    "icon": "bed",
+    "color": "#3F5AA6"
+   },
+   "address": "40 Orchard Hill",
+   "lat": 38.704,
+   "lng": -9.4223,
+   "priceLevel": 3,
+   "rating": 0.0,
+   "reviewCount": 0,
+   "featured": false,
+   "hours": {
+    "mon": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "tue": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "wed": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "thu": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "fri": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "sat": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "sun": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Five rooms in a restored merchant's house, ten minutes on foot from the station.",
+   "phone": "+351 555 0107",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "garden",
+    "quiet",
+    "families"
+   ],
+   "shareUrl": "",
+   "art": "places-to-stay",
+   "reviews": []
+  },
+  {
+   "slug": "keys-by-marlow",
+   "name": "Keys by Marlow",
+   "summary": "Locksmith and key cutting, day and night",
+   "category": {
+    "slug": "services",
+    "name": "Services",
+    "icon": "hammer",
+    "color": "#5B6470"
+   },
+   "address": "11 Church Square",
+   "lat": 38.6996,
+   "lng": -9.4208,
+   "priceLevel": 2,
+   "rating": 0.0,
+   "reviewCount": 0,
+   "featured": false,
+   "hours": {
+    "mon": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "tue": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "wed": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "thu": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "fri": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Most keys are cut in five minutes. The night number is on the door.",
+   "phone": "+351 555 0123",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "locksmith",
+    "keys",
+    "emergency"
+   ],
+   "shareUrl": "",
+   "art": "services",
+   "reviews": []
+  },
+  {
+   "slug": "lantern-hill-park",
+   "name": "Lantern Hill Park",
+   "summary": "The best view in town and a proper playground",
+   "category": {
+    "slug": "outdoors",
+    "name": "Outdoors",
+    "icon": "leaf",
+    "color": "#3C7A3F"
+   },
+   "address": "Orchard Hill",
+   "lat": 38.7057,
+   "lng": -9.4246,
+   "priceLevel": 0,
+   "rating": 0.0,
+   "reviewCount": 0,
+   "featured": false,
+   "hours": {
+    "mon": [
+     [
+      "06:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "06:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "06:00",
+      "22:00"
+     ]
+    ],
+    "thu": [
+     [
+      "06:00",
+      "22:00"
+     ]
+    ],
+    "fri": [
+     [
+      "06:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "06:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "06:00",
+      "22:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Bring a picnic. The gate on Orchard Hill has the gentler path.",
+   "phone": "+351 555 0114",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "park",
+    "view",
+    "playground"
+   ],
+   "shareUrl": "",
+   "art": "outdoors",
+   "reviews": []
+  },
+  {
+   "slug": "larkhaven-market-hall",
+   "name": "Larkhaven Market Hall",
+   "summary": "Twenty stalls under one iron roof",
+   "category": {
+    "slug": "shops",
+    "name": "Shops",
+    "icon": "bag-handle",
+    "color": "#9A3D73"
+   },
+   "address": "Market Place",
+   "lat": 38.7006,
+   "lng": -9.4198,
+   "priceLevel": 1,
+   "rating": 5.0,
+   "reviewCount": 1,
+   "featured": true,
+   "hours": {
+    "wed": [
+     [
+      "08:00",
+      "14:00"
+     ]
+    ],
+    "sat": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Vegetables, cheese, fish and flowers. Saturdays are busiest, and most stalls take cards.",
+   "phone": "+351 555 0110",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "market",
+    "food",
+    "local"
+   ],
+   "shareUrl": "",
+   "art": "shops",
+   "reviews": [
+    {
+     "id": 6,
+     "author": "Jonas",
+     "rating": 5,
+     "body": "Go early on Saturday for the cheese stall.",
+     "createdAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "slug": "little-star-cinema",
+   "name": "Little Star Cinema",
+   "summary": "One screen, sixty seats, real popcorn",
+   "category": {
+    "slug": "arts-and-culture",
+    "name": "Arts and culture",
+    "icon": "color-palette",
+    "color": "#6A4BA3"
+   },
+   "address": "15 Station Road",
+   "lat": 38.702,
+   "lng": -9.4188,
+   "priceLevel": 1,
+   "rating": 5.0,
+   "reviewCount": 1,
+   "featured": false,
+   "hours": {
+    "thu": [
+     [
+      "18:00",
+      "23:00"
+     ]
+    ],
+    "fri": [
+     [
+      "18:00",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "14:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "14:00",
+      "23:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Old favorites on weekdays and new releases on weekends. Tickets are sold at the door.",
+   "phone": "+351 555 0116",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "cinema",
+    "evening",
+    "family"
+   ],
+   "shareUrl": "",
+   "art": "arts-and-culture",
+   "reviews": [
+    {
+     "id": 12,
+     "author": "Nadia",
+     "rating": 5,
+     "body": "Charming old cinema with proper popcorn.",
+     "createdAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "slug": "night-owl-grill",
+   "name": "Night Owl Grill",
+   "summary": "Burgers and late plates until two in the morning",
+   "category": {
+    "slug": "restaurants",
+    "name": "Restaurants",
+    "icon": "restaurant",
+    "color": "#B4452F"
+   },
+   "address": "52 Station Road",
+   "lat": 38.7025,
+   "lng": -9.4177,
+   "priceLevel": 2,
+   "rating": 3.0,
+   "reviewCount": 1,
+   "featured": false,
+   "hours": {
+    "wed": [
+     [
+      "17:00",
+      "00:00"
+     ]
+    ],
+    "thu": [
+     [
+      "17:00",
+      "00:00"
+     ]
+    ],
+    "fri": [
+     [
+      "17:00",
+      "02:00"
+     ]
+    ],
+    "sat": [
+     [
+      "17:00",
+      "02:00"
+     ]
+    ],
+    "sun": [
+     [
+      "17:00",
+      "23:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "The kitchen stays open when everything else has closed. Loud, friendly and good for groups.",
+   "phone": "+351 555 0102",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "burgers",
+    "late night",
+    "groups"
+   ],
+   "shareUrl": "",
+   "art": "restaurants",
+   "reviews": [
+    {
+     "id": 11,
+     "author": "Sam",
+     "rating": 3,
+     "body": "Tasty but noisy, and the wait was long.",
+     "createdAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "slug": "nori-lime",
+   "name": "Nori & Lime",
+   "summary": "Fresh bowls, sushi rolls and cold noodles",
+   "category": {
+    "slug": "restaurants",
+    "name": "Restaurants",
+    "icon": "restaurant",
+    "color": "#B4452F"
+   },
+   "address": "17 Mill Lane",
+   "lat": 38.701,
+   "lng": -9.4227,
+   "priceLevel": 2,
+   "rating": 4.0,
+   "reviewCount": 1,
+   "featured": false,
+   "hours": {
+    "mon": [
+     [
+      "11:30",
+      "21:30"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "21:30"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "21:30"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "21:30"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "21:30"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "21:30"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Counter seating for twelve and quick takeaway. Most dishes can be made vegan, and the staff know their allergens.",
+   "phone": "+351 555 0101",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "sushi",
+    "vegan",
+    "takeaway"
+   ],
+   "shareUrl": "",
+   "art": "restaurants",
+   "reviews": [
+    {
+     "id": 8,
+     "author": "Sofia",
+     "rating": 4,
+     "body": "Fresh and quick. The cold noodles are my favorite.",
+     "createdAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "slug": "north-pier-kayaks",
+   "name": "North Pier Kayaks",
+   "summary": "Rent a kayak or join the sunset tour",
+   "category": {
+    "slug": "outdoors",
+    "name": "Outdoors",
+    "icon": "leaf",
+    "color": "#3C7A3F"
+   },
+   "address": "North Pier",
+   "lat": 38.6968,
+   "lng": -9.4153,
+   "priceLevel": 2,
+   "rating": 0.0,
+   "reviewCount": 0,
+   "featured": false,
+   "hours": {
+    "fri": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ],
+    "sat": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ],
+    "sun": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Tours leave every hour in summer. Dry bags and life jackets are included, and beginners are welcome.",
+   "phone": "+351 555 0113",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "kayak",
+    "tours",
+    "sea"
+   ],
+   "shareUrl": "",
+   "art": "outdoors",
+   "reviews": []
+  },
+  {
+   "slug": "pine-paper",
+   "name": "Pine & Paper",
+   "summary": "Notebooks, inks and small gifts",
+   "category": {
+    "slug": "shops",
+    "name": "Shops",
+    "icon": "bag-handle",
+    "color": "#9A3D73"
+   },
+   "address": "7 Mill Lane",
+   "lat": 38.7008,
+   "lng": -9.422,
+   "priceLevel": 2,
+   "rating": 0.0,
+   "reviewCount": 0,
+   "featured": false,
+   "hours": {
+    "tue": [
+     [
+      "10:00",
+      "17:30"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "17:30"
+     ]
+    ],
+    "thu": [
+     [
+      "10:00",
+      "17:30"
+     ]
+    ],
+    "fri": [
+     [
+      "10:00",
+      "17:30"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "17:30"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "A stationery shop with a tiny print press in the window. Cards can be printed the same day.",
+   "phone": "+351 555 0111",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "gifts",
+    "stationery",
+    "printing"
+   ],
+   "shareUrl": "",
+   "art": "shops",
+   "reviews": []
+  },
+  {
+   "slug": "salt-crumb",
+   "name": "Salt & Crumb",
+   "summary": "Neighborhood bakery with sourdough from six",
+   "category": {
+    "slug": "cafes",
+    "name": "Cafes",
+    "icon": "cafe",
+    "color": "#8A5A2B"
+   },
+   "address": "28 Mill Lane",
+   "lat": 38.7014,
+   "lng": -9.4234,
+   "priceLevel": 1,
+   "rating": 0.0,
+   "reviewCount": 0,
+   "featured": false,
+   "hours": {
+    "tue": [
+     [
+      "06:00",
+      "14:00"
+     ]
+    ],
+    "wed": [
+     [
+      "06:00",
+      "14:00"
+     ]
+    ],
+    "thu": [
+     [
+      "06:00",
+      "14:00"
+     ]
+    ],
+    "fri": [
+     [
+      "06:00",
+      "14:00"
+     ]
+    ],
+    "sat": [
+     [
+      "06:00",
+      "14:00"
+     ]
+    ],
+    "sun": [
+     [
+      "06:00",
+      "14:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Come before nine for the cardamom buns. Bread is baked in two rounds, at six and at noon.",
+   "phone": "+351 555 0104",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "bakery",
+    "breakfast",
+    "bread"
+   ],
+   "shareUrl": "",
+   "art": "cafes",
+   "reviews": []
+  },
+  {
+   "slug": "second-cup",
+   "name": "Second Cup",
+   "summary": "Single-origin coffee and a very long cake counter",
+   "category": {
+    "slug": "cafes",
+    "name": "Cafes",
+    "icon": "cafe",
+    "color": "#8A5A2B"
+   },
+   "address": "9 Church Square",
+   "lat": 38.7001,
+   "lng": -9.4211,
+   "priceLevel": 1,
+   "rating": 4.5,
+   "reviewCount": 2,
+   "featured": true,
+   "hours": {
+    "mon": [
+     [
+      "07:30",
+      "18:00"
+     ]
+    ],
+    "tue": [
+     [
+      "07:30",
+      "18:00"
+     ]
+    ],
+    "wed": [
+     [
+      "07:30",
+      "18:00"
+     ]
+    ],
+    "thu": [
+     [
+      "07:30",
+      "18:00"
+     ]
+    ],
+    "fri": [
+     [
+      "07:30",
+      "18:00"
+     ]
+    ],
+    "sat": [
+     [
+      "08:30",
+      "17:00"
+     ]
+    ],
+    "sun": [
+     [
+      "08:30",
+      "17:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "They roast on site on Mondays, and the whole street smells of it. There are sockets at the back tables and nobody minds a laptop.",
+   "phone": "+351 555 0103",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "coffee",
+    "cake",
+    "wifi"
+   ],
+   "shareUrl": "",
+   "art": "cafes",
+   "reviews": [
+    {
+     "id": 3,
+     "author": "Amara",
+     "rating": 5,
+     "body": "Best flat white in town, and the carrot cake is huge.",
+     "createdAt": "2026-12-29"
+    },
+    {
+     "id": 4,
+     "author": "Leo",
+     "rating": 4,
+     "body": "Good place to work for an hour or two.",
+     "createdAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "slug": "spoke-chain",
+   "name": "Spoke & Chain",
+   "summary": "Bike repairs, usually done the same day",
+   "category": {
+    "slug": "services",
+    "name": "Services",
+    "icon": "hammer",
+    "color": "#5B6470"
+   },
+   "address": "19 Mill Lane",
+   "lat": 38.7012,
+   "lng": -9.4224,
+   "priceLevel": 1,
+   "rating": 5.0,
+   "reviewCount": 1,
+   "featured": false,
+   "hours": {
+    "mon": [
+     [
+      "09:00",
+      "18:00"
+     ]
+    ],
+    "tue": [
+     [
+      "09:00",
+      "18:00"
+     ]
+    ],
+    "wed": [
+     [
+      "09:00",
+      "18:00"
+     ]
+    ],
+    "thu": [
+     [
+      "09:00",
+      "18:00"
+     ]
+    ],
+    "fri": [
+     [
+      "09:00",
+      "18:00"
+     ]
+    ],
+    "sat": [
+     [
+      "09:00",
+      "14:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Drop your bike off before eleven and it is often ready by evening. They also buy and sell used bikes.",
+   "phone": "+351 555 0121",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "bikes",
+    "repair",
+    "rental"
+   ],
+   "shareUrl": "",
+   "art": "services",
+   "reviews": [
+    {
+     "id": 9,
+     "author": "Ravi",
+     "rating": 5,
+     "body": "Fixed my brakes in an hour and charged a fair price.",
+     "createdAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "slug": "stillwater-yoga",
+   "name": "Stillwater Yoga",
+   "summary": "Morning flow and slow evening classes",
+   "category": {
+    "slug": "health",
+    "name": "Health",
+    "icon": "medkit",
+    "color": "#1F7A8C"
+   },
+   "address": "5 Library Walk",
+   "lat": 38.699,
+   "lng": -9.4252,
+   "priceLevel": 1,
+   "rating": 0.0,
+   "reviewCount": 0,
+   "featured": false,
+   "hours": {
+    "mon": [
+     [
+      "06:30",
+      "09:00"
+     ],
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "06:30",
+      "09:00"
+     ],
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "06:30",
+      "09:00"
+     ],
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "06:30",
+      "09:00"
+     ],
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "06:30",
+      "09:00"
+     ],
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "All levels, with mats to borrow. The first class is free.",
+   "phone": "+351 555 0120",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "yoga",
+    "classes",
+    "beginners"
+   ],
+   "shareUrl": "",
+   "art": "health",
+   "reviews": []
+  },
+  {
+   "slug": "the-copper-pot",
+   "name": "The Copper Pot",
+   "summary": "Slow-cooked stews and warm bread, right on the quay",
+   "category": {
+    "slug": "restaurants",
+    "name": "Restaurants",
+    "icon": "restaurant",
+    "color": "#B4452F"
+   },
+   "address": "4 Quay Street",
+   "lat": 38.6991,
+   "lng": -9.4194,
+   "priceLevel": 3,
+   "rating": 4.5,
+   "reviewCount": 2,
+   "featured": true,
+   "hours": {
+    "tue": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "18:30",
+      "22:30"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "18:30",
+      "22:30"
+     ]
+    ],
+    "thu": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "18:30",
+      "22:30"
+     ]
+    ],
+    "fri": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "18:30",
+      "23:30"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "18:30",
+      "23:30"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "16:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "A small dining room with an open kitchen. The menu follows the market and changes every Thursday. Ask for the table by the window if you like watching the boats come in.",
+   "phone": "+351 555 0100",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "dinner",
+    "seafood",
+    "terrace"
+   ],
+   "shareUrl": "",
+   "art": "restaurants",
+   "reviews": [
+    {
+     "id": 1,
+     "author": "Ines",
+     "rating": 5,
+     "body": "The fish stew was wonderful and nobody rushed us.",
+     "createdAt": "2026-12-29"
+    },
+    {
+     "id": 2,
+     "author": "Tom",
+     "rating": 4,
+     "body": "Great food. Book ahead on weekends.",
+     "createdAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "slug": "the-reading-room",
+   "name": "The Reading Room",
+   "summary": "Tea, scones and two thousand used books",
+   "category": {
+    "slug": "cafes",
+    "name": "Cafes",
+    "icon": "cafe",
+    "color": "#8A5A2B"
+   },
+   "address": "3 Library Walk",
+   "lat": 38.6987,
+   "lng": -9.4246,
+   "priceLevel": 1,
+   "rating": 0.0,
+   "reviewCount": 0,
+   "featured": false,
+   "hours": {
+    "mon": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Borrow, buy or just read. The upstairs room is a quiet space without phones.",
+   "phone": "+351 555 0105",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "tea",
+    "books",
+    "quiet"
+   ],
+   "shareUrl": "",
+   "art": "cafes",
+   "reviews": []
+  },
+  {
+   "slug": "the-tide-gallery",
+   "name": "The Tide Gallery",
+   "summary": "New work by coastal painters and potters",
+   "category": {
+    "slug": "arts-and-culture",
+    "name": "Arts and culture",
+    "icon": "color-palette",
+    "color": "#6A4BA3"
+   },
+   "address": "22 Quay Street",
+   "lat": 38.6983,
+   "lng": -9.4176,
+   "priceLevel": 1,
+   "rating": 4.0,
+   "reviewCount": 1,
+   "featured": false,
+   "hours": {
+    "wed": [
+     [
+      "11:00",
+      "17:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "17:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "17:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "17:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "17:00"
+     ]
+    ]
+   },
+   "photo": null,
+   "distanceKm": null,
+   "photos": [],
+   "description": "Shows change every six weeks, with a free opening evening. The pottery studio runs classes on Wednesdays.",
+   "phone": "+351 555 0115",
+   "website": "https://example.com",
+   "email": "",
+   "tags": [
+    "gallery",
+    "pottery",
+    "classes"
+   ],
+   "shareUrl": "",
+   "art": "arts-and-culture",
+   "reviews": [
+    {
+     "id": 10,
+     "author": "Elena",
+     "rating": 4,
+     "body": "Small but well chosen. The pottery class was fun.",
+     "createdAt": "2026-12-29"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+import type { Strings } from './en';
+
+export const tr: Strings = {
+  'tab.home': 'Ana sayfa', 'tab.explore': 'Keşfet', 'tab.saved': 'Kayıtlı', 'tab.more': 'Diğer',
+  'home.search': 'Mekân ara', 'home.featured': 'Öne çıkanlar', 'home.categories': 'Göz at', 'home.top': 'En yüksek puanlılar',
+  'home.seeAll': 'Tümünü gör', 'home.openNow': 'Şu an açık',
+  'explore.title': 'Keşfet', 'explore.all': 'Tümü', 'explore.open': 'Şu an açık', 'explore.near': 'Yakınımda',
+  'explore.rated': 'En yüksek puanlı', 'explore.az': 'A’dan Z’ye', 'explore.newest': 'En yeni', 'explore.clear': 'Aramayı temizle',
+  'explore.none': 'Sonuç bulunamadı', 'explore.noneHelp': 'Başka bir kelime deneyin veya filtreleri temizleyin.', 'explore.reset': 'Filtreleri temizle',
+  'explore.results.one': '{n} mekân', 'explore.results.other': '{n} mekân',
+  'location.off': 'Bu uygulama için konum kapalı. Uzaklığa göre sıralamak için telefon ayarlarından açın.',
+  'location.failed': 'Konumunuz bulunamadı. Dışarıda veya pencere kenarında tekrar deneyin.',
+  'saved.title': 'Kayıtlı', 'saved.none': 'Henüz kayıtlı mekân yok', 'saved.noneHelp': 'Bir mekânı burada tutmak için kalbe dokunun. Kayıtlı mekânlar internet olmadan da açılır.', 'saved.explore': 'Mekânları keşfet',
+  'place.save': 'Kaydet', 'place.unsave': 'Kayıtlılardan çıkar', 'place.call': 'Ara', 'place.directions': 'Yol tarifi', 'place.website': 'Web sitesi',
+  'place.email': 'E-posta', 'place.share': 'Paylaş', 'place.about': 'Hakkında', 'place.hours': 'Çalışma saatleri', 'place.address': 'Adres',
+  'place.today': 'Bugün', 'place.closed': 'Kapalı', 'place.allDay': '24 saat açık', 'place.featured': 'Öne çıkan',
+  'place.reviews': 'Yorumlar', 'place.noReviews': 'Henüz yorum yok',
+  'place.gone': 'Bu mekân artık listede değil',
+  'place.price': 'Fiyat düzeyi 4 üzerinden {n}', 'place.photo': 'Fotoğraf {n} / {total}', 'place.noHours': 'Saatler belirtilmemiş',
+  'status.open': 'Açık', 'status.until': 'Açık, kapanış {time}', 'status.closed': 'Kapalı',
+  'status.opensToday': 'Kapalı, açılış {time}', 'status.opensDay': 'Kapalı, açılış {day} {time}',
+  'rating.summary.one': '{n} yorumda {rating}', 'rating.summary.other': '{n} yorumda {rating}', 'rating.stars': '5 üzerinden {n} yıldız', 'rating.new': 'Yeni',
+  'more.title': 'Diğer', 'more.contact': 'Bize ulaşın', 'more.appearance': 'Görünüm',
+  'more.language': 'Dil', 'more.auto': 'Otomatik', 'more.light': 'Açık', 'more.dark': 'Koyu', 'more.version': 'Sürüm {version}',
+  'state.offline': 'Bağlantı yok. En son kaydedilenler gösteriliyor.', 'state.failed': 'Yüklenemedi', 'state.failedHelp': 'Bağlantınızı kontrol edip tekrar deneyin.',
+  'state.retry': 'Tekrar dene', 'state.loading': 'Yükleniyor', 'state.back': 'Geri',
+  'day.mon': 'Pazartesi', 'day.tue': 'Salı', 'day.wed': 'Çarşamba', 'day.thu': 'Perşembe', 'day.fri': 'Cuma', 'day.sat': 'Cumartesi', 'day.sun': 'Pazar',
+};

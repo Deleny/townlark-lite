@@ -1,0 +1,28 @@
+import type { Strings } from './en';
+
+export const es: Strings = {
+  'tab.home': 'Inicio', 'tab.explore': 'Explorar', 'tab.saved': 'Guardados', 'tab.more': 'Más',
+  'home.search': 'Buscar lugares', 'home.featured': 'Destacados', 'home.categories': 'Categorías', 'home.top': 'Mejor valorados',
+  'home.seeAll': 'Ver todo', 'home.openNow': 'Abierto ahora',
+  'explore.title': 'Explorar', 'explore.all': 'Todo', 'explore.open': 'Abierto ahora', 'explore.near': 'Cerca de mí',
+  'explore.rated': 'Mejor valorados', 'explore.az': 'De la A a la Z', 'explore.newest': 'Más nuevos', 'explore.clear': 'Borrar la búsqueda',
+  'explore.none': 'Sin resultados', 'explore.noneHelp': 'Prueba con otra palabra o quita los filtros.', 'explore.reset': 'Quitar filtros',
+  'explore.results.one': '{n} lugar', 'explore.results.other': '{n} lugares',
+  'location.off': 'La ubicación está desactivada para esta app. Actívala en los ajustes del teléfono para ordenar por distancia.',
+  'location.failed': 'No se encontró tu ubicación. Inténtalo de nuevo al aire libre o cerca de una ventana.',
+  'saved.title': 'Guardados', 'saved.none': 'Aún no hay lugares guardados', 'saved.noneHelp': 'Toca el corazón de un lugar para tenerlo aquí. Los lugares guardados también se abren sin internet.', 'saved.explore': 'Explorar lugares',
+  'place.save': 'Guardar', 'place.unsave': 'Quitar de guardados', 'place.call': 'Llamar', 'place.directions': 'Cómo llegar', 'place.website': 'Sitio web',
+  'place.email': 'Correo', 'place.share': 'Compartir', 'place.about': 'Acerca de', 'place.hours': 'Horario', 'place.address': 'Dirección',
+  'place.today': 'Hoy', 'place.closed': 'Cerrado', 'place.allDay': 'Abierto 24 horas', 'place.featured': 'Destacado',
+  'place.reviews': 'Reseñas', 'place.noReviews': 'Aún no hay reseñas',
+  'place.gone': 'Este lugar ya no aparece en la guía',
+  'place.price': 'Nivel de precio {n} de 4', 'place.photo': 'Foto {n} de {total}', 'place.noHours': 'Horario no indicado',
+  'status.open': 'Abierto', 'status.until': 'Abierto hasta las {time}', 'status.closed': 'Cerrado',
+  'status.opensToday': 'Cerrado, abre a las {time}', 'status.opensDay': 'Cerrado, abre el {day} a las {time}',
+  'rating.summary.one': '{rating} de {n} reseña', 'rating.summary.other': '{rating} de {n} reseñas', 'rating.stars': '{n} de 5 estrellas', 'rating.new': 'Nuevo',
+  'more.title': 'Más', 'more.contact': 'Contacto', 'more.appearance': 'Apariencia',
+  'more.language': 'Idioma', 'more.auto': 'Automático', 'more.light': 'Claro', 'more.dark': 'Oscuro', 'more.version': 'Versión {version}',
+  'state.offline': 'Sin conexión. Se muestra lo guardado la última vez.', 'state.failed': 'No se pudo cargar', 'state.failedHelp': 'Revisa tu conexión e inténtalo de nuevo.',
+  'state.retry': 'Reintentar', 'state.loading': 'Cargando', 'state.back': 'Atrás',
+  'day.mon': 'lunes', 'day.tue': 'martes', 'day.wed': 'miércoles', 'day.thu': 'jueves', 'day.fri': 'viernes', 'day.sat': 'sábado', 'day.sun': 'domingo',
+};
