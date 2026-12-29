@@ -20,6 +20,7 @@ export default function Explore() {
   const { theme, t } = useApp();
   const params = useLocalSearchParams<{ category?: string; sort?: string; open?: string; focus?: string; at?: string }>();
   const input = useRef<ComponentRef<typeof TextInput>>(null);
+  const [focused, setFocused] = useState(false);
   const [typed, setTyped] = useState('');
   const [q, setQ] = useState('');
   const [category, setCategory] = useState('');
@@ -84,12 +85,14 @@ export default function Explore() {
 
   return (
     <Screen title={t('explore.title')}>
-      <View style={[styles.search, { backgroundColor: theme.card, borderColor: theme.line }]}>
+      <View style={[styles.search, { backgroundColor: theme.card, borderColor: focused ? theme.accentText : theme.line }]}>
         <Icon name="search" size={20} color={theme.soft} />
         <TextInput
           ref={input}
           value={typed}
           onChangeText={setTyped}
+          onFocus={() => setFocused(true)}
+          onBlur={() => setFocused(false)}
           onSubmitEditing={() => setQ(typed.trim())}
           placeholder={t('home.search')}
           aria-label={t('home.search')}
@@ -139,8 +142,9 @@ export default function Explore() {
 }
 
 const styles = StyleSheet.create({
-  search: { flexDirection: 'row', alignItems: 'center', gap: space.s, minHeight: 50, borderWidth: 1, borderRadius: radius.m, marginHorizontal: space.l, paddingLeft: space.l },
-  input: { flex: 1, minHeight: 48, minWidth: 0 },
+  search: { flexDirection: 'row', alignItems: 'center', gap: space.s, minHeight: 50, borderWidth: 2, borderRadius: radius.m, marginHorizontal: space.l, paddingLeft: space.l },
+  // The whole box shows focus, so the browser's own outline is off.
+  input: { flex: 1, minHeight: 48, minWidth: 0, outlineWidth: 0 },
   chips: { gap: space.s, paddingHorizontal: space.l, paddingTop: space.m },
   head: { gap: space.s, paddingTop: space.m },
   list: { gap: space.s, paddingHorizontal: space.l, paddingBottom: space.xxl, flexGrow: 1 },

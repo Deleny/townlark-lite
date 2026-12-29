@@ -1,4 +1,5 @@
 import { Tabs } from 'expo-router/js-tabs';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Icon, type IconName } from '@/components/ui';
 import type { StringKey } from '@/lib/strings/en';
@@ -13,13 +14,15 @@ const TABS: { name: string; label: StringKey; icon: IconName }[] = [
 
 export default function TabsLayout() {
   const { theme, t } = useApp();
+  const { bottom } = useSafeAreaInsets();
   return (
     <Tabs
       screenOptions={{
         headerShown: false,
         tabBarActiveTintColor: theme.accentText,
         tabBarInactiveTintColor: theme.soft,
-        tabBarStyle: { backgroundColor: theme.card, borderTopColor: theme.line },
+        // A little taller than the default, which cuts off letters like g and ş on the web.
+        tabBarStyle: { height: 58 + bottom, backgroundColor: theme.card, borderTopColor: theme.line },
       }}>
       {TABS.map(({ name, label, icon }) => (
         <Tabs.Screen
